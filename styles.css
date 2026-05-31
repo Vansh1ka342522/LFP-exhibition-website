@@ -823,11 +823,9 @@ nav {
 .carousel-track {
   display: flex;
   transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
-  width: 300%; /* For 3 slides */
 }
 
 .carousel-slide {
-  width: 33.333%;
   flex-shrink: 0;
   padding: 0 10px;
 }
@@ -1286,6 +1284,16 @@ textarea.form-control {
   background: var(--color-light-peach);
 }
 
+.gallery-item[data-category="volunteering"] .gallery-img-wrapper {
+  aspect-ratio: 4 / 3;
+}
+
+.gallery-item[data-category="volunteering"] .gallery-img-wrapper img.real-image {
+  height: 100%;
+  object-fit: cover;
+  object-position: center 52%;
+}
+
 .gallery-item img {
   width: 100%;
   display: block;
@@ -1303,7 +1311,7 @@ textarea.form-control {
 }
 
 .gallery-caption {
-  padding: 20px;
+  display: none;
 }
 
 .gallery-caption h4 {

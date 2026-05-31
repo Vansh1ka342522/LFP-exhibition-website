@@ -144,6 +144,12 @@ function initCarouselSystem() {
   if (!track || slides.length === 0) return;
 
   let currentIndex = 0;
+  const slideWidth = 100 / slides.length;
+
+  track.style.width = `${slides.length * 100}%`;
+  slides.forEach(slide => {
+    slide.style.width = `${slideWidth}%`;
+  });
 
   // Create dot indicators
   slides.forEach((_, index) => {
@@ -168,7 +174,6 @@ function initCarouselSystem() {
     if (currentIndex < 0) currentIndex = slides.length - 1;
     if (currentIndex >= slides.length) currentIndex = 0;
 
-    const slideWidth = 100 / slides.length;
     track.style.transform = `translateX(-${currentIndex * slideWidth}%)`;
     updateDots();
   }
@@ -208,6 +213,28 @@ function initGallerySystem() {
 
   if (filterBtns.length === 0) return;
 
+  function applyFilter(filterValue) {
+    galleryItems.forEach(item => {
+      const itemCategory = item.dataset.category;
+      const shouldShow = itemCategory === filterValue;
+
+      // Apply scale transition to hide/show
+      if (shouldShow) {
+        item.classList.remove('hide');
+        setTimeout(() => {
+          item.style.opacity = '1';
+          item.style.transform = 'scale(1)';
+        }, 50);
+      } else {
+        item.style.opacity = '0';
+        item.style.transform = 'scale(0.8)';
+        setTimeout(() => {
+          item.classList.add('hide');
+        }, 350);
+      }
+    });
+  }
+
   filterBtns.forEach(btn => {
     btn.addEventListener('click', () => {
       const filterValue = btn.dataset.filter;
@@ -216,26 +243,12 @@ function initGallerySystem() {
       filterBtns.forEach(b => b.classList.remove('active'));
       btn.classList.add('active');
 
-      galleryItems.forEach(item => {
-        const itemCategory = item.dataset.category;
-
-        // Apply scale transition to hide/show
-        if (filterValue === 'all' || itemCategory === filterValue) {
-          item.classList.remove('hide');
-          setTimeout(() => {
-            item.style.opacity = '1';
-            item.style.transform = 'scale(1)';
-          }, 50);
-        } else {
-          item.style.opacity = '0';
-          item.style.transform = 'scale(0.8)';
-          setTimeout(() => {
-            item.classList.add('hide');
-          }, 350);
-        }
-      });
+      applyFilter(filterValue);
     });
   });
+
+  const activeFilter = document.querySelector('.filter-btn.active');
+  applyFilter(activeFilter ? activeFilter.dataset.filter : 'posters');
 }
 
 /**
