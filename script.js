@@ -10,7 +10,6 @@ document.addEventListener('DOMContentLoaded', () => {
   initTabSystem();
   initCarouselSystem();
   initGallerySystem();
-  initRippleSimulator();
   initVolunteeringForm();
   initImageFallbacks();
   initScrollAnimations();
@@ -198,55 +197,6 @@ function initCarouselSystem() {
   });
 }
 
-/**
- * 5. ADVOCACY AWARENESS RIPPLE SIMULATOR
- * Syncs SVG nodes, lines, and narrative cards to show how shelter advocacy cascades.
- */
-function initRippleSimulator() {
-  const nodes = document.querySelectorAll('.ripple-node');
-  const lines = document.querySelectorAll('.ripple-connector');
-  const steps = document.querySelectorAll('.ripple-step-card');
-
-  if (nodes.length === 0) return;
-
-  function setActiveStep(index) {
-    // Deactivate all
-    nodes.forEach(n => n.classList.remove('active'));
-    lines.forEach(l => l.classList.remove('active'));
-    steps.forEach(s => s.classList.remove('active'));
-
-    // Activate up to index
-    for (let i = 0; i <= index; i++) {
-      const targetNode = document.querySelector(`.ripple-node[data-step="${i}"]`);
-      if (targetNode) targetNode.classList.add('active');
-      
-      const targetStep = document.querySelector(`.ripple-step-card[data-step="${i}"]`);
-      if (targetStep) targetStep.classList.add('active');
-
-      if (i > 0) {
-        const targetLine = document.querySelector(`.ripple-connector[data-line="${i}"]`);
-        if (targetLine) targetLine.classList.add('active');
-      }
-    }
-  }
-
-  nodes.forEach(node => {
-    node.addEventListener('click', () => {
-      const stepIdx = parseInt(node.dataset.step);
-      setActiveStep(stepIdx);
-    });
-  });
-
-  steps.forEach(step => {
-    step.addEventListener('click', () => {
-      const stepIdx = parseInt(step.dataset.step);
-      setActiveStep(stepIdx);
-    });
-  });
-
-  // Start with first step active
-  setActiveStep(0);
-}
 
 /**
  * 6. MASONRY GALLERY FILTER
@@ -371,7 +321,7 @@ function initImageFallbacks() {
  * Smoothly fades elements into view as the user scrolls through the page.
  */
 function initScrollAnimations() {
-  const revealElements = document.querySelectorAll('.why-img-card, .why-content, .tab-info-card, .asset-frame, .quote-carousel, .ripple-simulator-card, .opp-item, .form-card, .gallery-item');
+  const revealElements = document.querySelectorAll('.why-img-card, .why-content, .tab-info-card, .asset-frame, .quote-carousel, .opp-item, .form-card, .gallery-item');
 
   // Add baseline styles to elements
   revealElements.forEach(el => {
