@@ -1,0 +1,773 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LFP - Shelter Dog Advocacy Exhibition</title>
+  <meta name="description" content="Discover LFP's exhibition showcasing our product, posters, and sign-up sheets that advocate for shelter dogs, raise public awareness, and bring light into their lives.">
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+  
+  <!-- JavaScript (defer loaded for speed and DOM safety) -->
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <!-- Floating Ambient Paw Prints Layer -->
+  <div id="paw-bg-container" class="paw-bg-container"></div>
+
+  <!-- Header & Navigation -->
+  <header>
+    <a href="#hero" class="logo">
+      <svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+        <path d="M256 224c35.3 0 64-28.7 64-64s-28.7-64-64-64s-64 28.7-64 64s28.7 64 64 64zm-96-32c0-35.3-28.7-64-64-64s-64 28.7-64 64s28.7 64 64 64s64-28.7 64-64zm192 0c0 35.3 28.7 64 64 64s64-28.7 64-64s-28.7-64-64-64s-64 28.7-64 64zm-146.5 96c-17.7 0-32 14.3-32 32c0 48.6 30 90.2 72.8 107.5c1.4 .6 2.9 1 4.4 1.3c8 1.6 16.3 2.5 24.8 2.5c8.3 0 16.3-.8 24-2.3c1.8-.4 3.7-.9 5.5-1.7C333.6 379.7 362 337.5 362 288c0-17.7-14.3-32-32-32H181.5z"/>
+      </svg>
+      LFP Project
+    </a>
+    <nav>
+      <a href="#why" class="nav-link">Why Support</a>
+      <a href="#what" class="nav-link">What We've Done</a>
+      <a href="#journal" class="nav-link">Process Journal</a>
+      <a href="#ripple" class="nav-link">Awareness Ripple</a>
+      <a href="#volunteer" class="nav-link">Volunteering</a>
+      <a href="#gallery" class="nav-link">Exhibition Gallery</a>
+      <a href="#volunteer" class="btn btn-accent" style="padding: 10px 20px; font-size: 0.9rem;">Join Us</a>
+    </nav>
+    <div id="scroll-indicator" class="scroll-indicator"></div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="hero" class="hero-section">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <span class="hero-tag">
+          <svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+            <path d="M256 512A256 256 0 1 0 256 0a256 256 0 1 0 0 512zm0-384c13.3 0 24 10.7 24 24V264c0 13.3-10.7 24-24 24s-24-10.7-24-24V152c0-13.3 10.7-24 24-24zm32 224a32 32 0 1 1 -64 0 32 32 0 1 1 64 0z"/>
+          </svg>
+          Advocating for Shelter Dogs
+        </span>
+        <h1>Shining Light on <span>Shelter Dogs</span></h1>
+        <p>
+          Every shelter dog carries a story of resilience, waiting to be heard. The LFP Project is a dedicated initiative focused on raising critical awareness, advocating for local adoption, and bringing literal and metaphorical light to dogs in shelters. Through design, volunteering, and public action, we prove that intentional advocacy saves lives.
+        </p>
+        <div class="hero-buttons">
+          <a href="#what" class="btn btn-primary">View Our Posters</a>
+          <a href="#volunteer" class="btn btn-secondary">Get Involved</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-circle-deco"></div>
+        <div class="hero-image-wrapper">
+          <!-- Fallback system is wired up in script.js for real images -->
+          <img src="images/hero_dog.jpg" alt="A hopeful shelter dog looking into the light" class="real-image">
+          <div class="image-placeholder">
+            <svg class="main-icon" viewBox="0 0 512 512">
+              <path d="M256 224c35.3 0 64-28.7 64-64s-28.7-64-64-64s-64 28.7-64 64s28.7 64 64 64zm-96-32c0-35.3-28.7-64-64-64s-64 28.7-64 64s28.7 64 64 64s64-28.7 64-64zm192 0c0 35.3 28.7 64 64 64s64-28.7 64-64s-28.7-64-64-64s-64 28.7-64 64zm-146.5 96c-17.7 0-32 14.3-32 32c0 48.6 30 90.2 72.8 107.5c1.4 .6 2.9 1 4.4 1.3c8 1.6 16.3 2.5 24.8 2.5c8.3 0 16.3-.8 24-2.3c1.8-.4 3.7-.9 5.5-1.7C333.6 379.7 362 337.5 362 288c0-17.7-14.3-32-32-32H181.5z"/>
+            </svg>
+            <div class="placeholder-tag">Hero Visual</div>
+            <div class="placeholder-text">images/hero_dog.jpg</div>
+            <div class="placeholder-desc">Add a high-quality, cinematic portrait of a shelter dog looking towards warm lighting here.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Paw Divider -->
+  <div class="paw-divider">
+    <svg viewBox="0 0 512 512"><path d="M256 224c35.3 0 64-28.7 64-64s-28.7-64-64-64s-64 28.7-64 64s28.7 64 64 64zm-96-32c0-35.3-28.7-64-64-64s-64 28.7-64 64s28.7 64 64 64s64-28.7 64-64zm192 0c0 35.3 28.7 64 64 64s64-28.7 64-64s-28.7-64-64-64s-64 28.7-64 64zm-146.5 96c-17.7 0-32 14.3-32 32c0 48.6 30 90.2 72.8 107.5c1.4 .6 2.9 1 4.4 1.3c8 1.6 16.3 2.5 24.8 2.5c8.3 0 16.3-.8 24-2.3c1.8-.4 3.7-.9 5.5-1.7C333.6 379.7 362 337.5 362 288c0-17.7-14.3-32-32-32H181.5z"/></svg>
+  </div>
+
+  <!-- The Why Section (Our Mission) -->
+  <section id="why" class="why-section section-padding">
+    <div class="container why-grid">
+      <div class="why-image-collage">
+        <div class="why-img-card">
+          <img src="images/why_dog.jpg" alt="Dog waiting in a kennel" class="real-image">
+          <div class="image-placeholder" style="aspect-ratio: 0.85;">
+            <svg class="main-icon" viewBox="0 0 512 512">
+              <path d="M226.5 92.9c14.3 42.9-.3 86.2-32.6 96.8s-70.1-15.6-84.4-58.5s.3-86.2 32.6-96.8s70.1 15.6 84.4 58.5zM100.4 198.6c18.9 41.1 5.4 86.1-30.2 100.5s-79.6-17-98.5-58.1s-5.4-86.1 30.2-100.5s79.6 17 98.5 58.1zm337.9-72.9c-14.3-42.9-52-69.1-84.4-58.5s-46.9 53.9-32.6 96.8s52 69.1 84.4 58.5s46.9-53.9 32.6-96.8zm73.3 173.4c-18.9-41.1-59.4-58.1-98.5-58.1s-68.3 42.4-30.2 100.5s59.4 58.1 98.5 58.1s68.3-42.4 30.2-100.5zM383 318.5c-15.2-1.9-29.9 7.7-33.7 22.8c-1.8 7.3-6.5 13.5-12.7 17.5c-6.1 4-13.6 5.2-20.7 3.3c-23.7-6.2-48.4-9.6-74-9.6s-50.2 3.4-74 9.6c-7.1 1.9-14.6 .7-20.7-3.3c-6.1-4-10.8-10.2-12.7-17.5c-3.8-15-18.5-24.6-33.7-22.8s-24.6 18.5-22.8 33.7c5.1 41.8 24.3 79.1 52.8 106.8c12.2 11.9 28.7 18.5 45.8 18.5H346c17.1 0 33.6-6.6 45.8-18.5c28.5-27.7 47.7-65 52.8-106.8c1.9-15.2-7.7-29.9-22.8-33.7z"/>
+            </svg>
+            <div class="placeholder-tag">Context Visual</div>
+            <div class="placeholder-text">images/why_dog.jpg</div>
+            <div class="placeholder-desc">Add a moving, close-up photograph of shelter dogs waiting patiently in their kennels.</div>
+          </div>
+        </div>
+        <div class="why-img-card offset">
+          <img src="images/volunteer1.jpg" alt="Volunteers comforting a shelter dog" class="real-image">
+          <div class="image-placeholder" style="aspect-ratio: 0.85;">
+            <svg class="main-icon" viewBox="0 0 512 512">
+              <path d="M47.6 300.4L228.3 469.1c7.5 7 17.4 10.9 27.7 10.9s20.2-3.9 27.7-10.9L464.4 300.4c30.4-28.3 47.6-68 47.6-109.5v-5.8c0-69.9-50.5-129.5-119.4-141C347 36.5 300.6 51.4 268 84L256 96 244 84c-32.6-32.6-79-47.5-124.6-39.9C50.5 55.6 0 115.2 0 185.1v5.8c0 41.5 17.2 81.2 47.6 109.5z"/>
+            </svg>
+            <div class="placeholder-tag">Action Visual</div>
+            <div class="placeholder-text">images/volunteer1.jpg</div>
+            <div class="placeholder-desc">Add an image showing human connection, like a volunteer reaching out to pet or soothe a dog.</div>
+          </div>
+        </div>
+        <div class="why-badge">
+          <span>60%</span>
+          Adoption increase<br>with active advocacy.
+        </div>
+      </div>
+      <div class="why-content">
+        <span class="section-tag">Our Inspiration</span>
+        <h2>The Voice Shelter Dogs Don't Have</h2>
+        <p>
+          Millions of loving, healthy dogs enter public shelters each year. Unfortunately, due to limited resources, many shelters struggle to capture the public's attention. Without a voice, these animals remain hidden behind cold iron bars.
+        </p>
+        <p>
+          <strong>Advocacy is the bridge.</strong> When we actively highlight their personalities, create campaigns, and host sign-up drives, we bring their stories into the spotlight. By changing how shelter dogs are perceived, we transform pity into hopeful local action. That is the core purpose of LFP—bringing light to shelter kenneled dogs and showing they are ready to fill homes with joy.
+        </p>
+        
+        <div class="stats-bar">
+          <div class="stat-item">
+            <div class="stat-num">3.1M</div>
+            <div class="stat-label">Dogs Enter Shelters<br>Each Year</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-num">390k</div>
+            <div class="stat-label">Animals Still Euthanized<br>Due to Lack of Space</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-num">2x</div>
+            <div class="stat-label">Adoption Speed Increase<br>via Visual Campaigning</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Paw Divider -->
+  <div class="paw-divider">
+    <svg viewBox="0 0 512 512"><path d="M256 224c35.3 0 64-28.7 64-64s-28.7-64-64-64s-64 28.7-64 64s28.7 64 64 64zm-96-32c0-35.3-28.7-64-64-64s-64 28.7-64 64s28.7 64 64 64s64-28.7 64-64zm192 0c0 35.3 28.7 64 64 64s64-28.7 64-64s-28.7-64-64-64s-64 28.7-64 64zm-146.5 96c-17.7 0-32 14.3-32 32c0 48.6 30 90.2 72.8 107.5c1.4 .6 2.9 1 4.4 1.3c8 1.6 16.3 2.5 24.8 2.5c8.3 0 16.3-.8 24-2.3c1.8-.4 3.7-.9 5.5-1.7C333.6 379.7 362 337.5 362 288c0-17.7-14.3-32-32-32H181.5z"/></svg>
+  </div>
+
+  <!-- What We Have Done Section -->
+  <section id="what" class="done-section section-padding">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Project Deliverables</span>
+        <h2>What We Have Done</h2>
+        <p>Explore the tangible assets and campaigns we designed to spread awareness and advocate directly for shelter dogs in our local community.</p>
+      </div>
+
+      <!-- Interactive Tab Selection Buttons -->
+      <div class="tabs-container">
+        <button class="tab-btn active" data-tab="posters">Awareness Posters</button>
+        <button class="tab-btn" data-tab="signup">Sign-up Sheets</button>
+        <button class="tab-btn" data-tab="volunteering">Volunteering Outreach</button>
+      </div>
+
+      <!-- Tab Content 1: Posters -->
+      <div id="tab-posters" class="tab-content active">
+        <div class="tab-grid-layout">
+          <div class="tab-info-card">
+            <h3>Visual Posters Campaign</h3>
+            <p>
+              We designed multiple modern, high-impact awareness posters and distributed them across high-traffic local communities, cafes, and libraries. The visual goal was to catch eyes instantly and break the stereotype that shelter dogs are "damaged."
+            </p>
+            <p>
+              Each poster showcases warm, high-contrast photography of adoptable dogs, paired with striking, hopeful typography and QR codes linking directly to shelter adoption profiles.
+            </p>
+            <ul class="tab-features">
+              <li>
+                <svg viewBox="0 0 512 512"><path d="M256 512A256 256 0 1 0 256 0a256 256 0 1 0 0 512zM369 209L241 337c-9.4 9.4-24.6 9.4-33.9 0l-64-64c-9.4-9.4-9.4-24.6 0-33.9s24.6-9.4 33.9 0l47 47L335 175c9.4-9.4 24.6-9.4 33.9 0s9.4 24.6 0 33.9z"/></svg>
+                Stunning high-quality design layout
+              </li>
+              <li>
+                <svg viewBox="0 0 512 512"><path d="M256 512A256 256 0 1 0 256 0a256 256 0 1 0 0 512zM369 209L241 337c-9.4 9.4-24.6 9.4-33.9 0l-64-64c-9.4-9.4-9.4-24.6 0-33.9s24.6-9.4 33.9 0l47 47L335 175c9.4-9.4 24.6-9.4 33.9 0s9.4 24.6 0 33.9z"/></svg>
+                Emotional, action-oriented messaging
+              </li>
+              <li>
+                <svg viewBox="0 0 512 512"><path d="M256 512A256 256 0 1 0 256 0a256 256 0 1 0 0 512zM369 209L241 337c-9.4 9.4-24.6 9.4-33.9 0l-64-64c-9.4-9.4-9.4-24.6 0-33.9s24.6-9.4 33.9 0l47 47L335 175c9.4-9.4 24.6-9.4 33.9 0s9.4 24.6 0 33.9z"/></svg>
+                Direct shelter adoption links integration
+              </li>
+            </ul>
+          </div>
+          <div class="tab-visual-side">
+            <div class="asset-frame">
+              <img src="images/poster1.png" alt="Advocacy Poster 1" class="real-image">
+              <div class="image-placeholder">
+                <svg class="main-icon" viewBox="0 0 512 512">
+                  <path d="M112 0C76.7 0 48 28.7 48 64V448c0 35.3 28.7 64 64 64H384c35.3 0 64-28.7 64-64V64c0-35.3-28.7-64-64-64H112zM160 96H352c8.8 0 16 7.2 16 16s-7.2 16-16 16H160c-8.8 0-16-7.2-16-16s7.2-16 16-16zm0 96H352c8.8 0 16 7.2 16 16s-7.2 16-16 16H160c-8.8 0-16-7.2-16-16s7.2-16 16-16zm-32 96c0-8.8 7.2-16 16-16H368c8.8 0 16 7.2 16 16v96c0 8.8-7.2 16-16 16H144c-8.8 0-16-7.2-16-16V288z"/>
+                </svg>
+                <div class="placeholder-tag">Poster File</div>
+                <div class="placeholder-text">images/poster1.png</div>
+                <div class="placeholder-desc">Drop your first custom designed PDF/PNG poster into the local images folder to show it here.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tab Content 2: Signup Sheet -->
+      <div id="tab-signup" class="tab-content">
+        <div class="tab-grid-layout">
+          <div class="tab-info-card">
+            <h3>Community Mobilization Sheets</h3>
+            <p>
+              To translate awareness into practical community action, we created a clear, inviting Sign-up Sheet designed for public booths, school campuses, and local events. 
+            </p>
+            <p>
+              Instead of a boring table of names, our sign-up sheet includes a mini-guide on how individuals can support shelter dogs instantly, such as micro-volunteering or sharing adoptable dogs on social media.
+            </p>
+            <ul class="tab-features">
+              <li>
+                <svg viewBox="0 0 512 512"><path d="M256 512A256 256 0 1 0 256 0a256 256 0 1 0 0 512zM369 209L241 337c-9.4 9.4-24.6 9.4-33.9 0l-64-64c-9.4-9.4-9.4-24.6 0-33.9s24.6-9.4 33.9 0l47 47L335 175c9.4-9.4 24.6-9.4 33.9 0s9.4 24.6 0 33.9z"/></svg>
+                Highly structured sign-up grid
+              </li>
+              <li>
+                <svg viewBox="0 0 512 512"><path d="M256 512A256 256 0 1 0 256 0a256 256 0 1 0 0 512zM369 209L241 337c-9.4 9.4-24.6 9.4-33.9 0l-64-64c-9.4-9.4-9.4-24.6 0-33.9s24.6-9.4 33.9 0l47 47L335 175c9.4-9.4 24.6-9.4 33.9 0s9.4 24.6 0 33.9z"/></svg>
+                Easy QR code integration for quick digital signups
+              </li>
+              <li>
+                <svg viewBox="0 0 512 512"><path d="M256 512A256 256 0 1 0 256 0a256 256 0 1 0 0 512zM369 209L241 337c-9.4 9.4-24.6 9.4-33.9 0l-64-64c-9.4-9.4-9.4-24.6 0-33.9s24.6-9.4 33.9 0l47 47L335 175c9.4-9.4 24.6-9.4 33.9 0s9.4 24.6 0 33.9z"/></svg>
+                Designed for high response and easy print sizes
+              </li>
+            </ul>
+          </div>
+          <div class="tab-visual-side">
+            <div class="asset-frame">
+              <img src="images/signup_sheet.png" alt="Community Signup Sheet" class="real-image">
+              <div class="image-placeholder">
+                <svg class="main-icon" viewBox="0 0 512 512">
+                  <path d="M96 96c0-35.3 28.7-64 64-64H416c35.3 0 64 28.7 64 64V416c0 35.3-28.7 64-64 64H160c-35.3 0-64-28.7-64-64V96zM96 288H32c-17.7 0-32-14.3-32-32s14.3-32 32-32H96v64zm0 96H32c-17.7 0-32-14.3-32-32s14.3-32 32-32H96v64zm0-192H32c-17.7 0-32-14.3-32-32s14.3-32 32-32H96v64z"/>
+                </svg>
+                <div class="placeholder-tag">Signup Sheet</div>
+                <div class="placeholder-text">images/signup_sheet.png</div>
+                <div class="placeholder-desc">Drop your scanned sign-up sheet or graphic layout in the images folder to showcase it here.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tab Content 3: Campaign Outreach -->
+      <div id="tab-volunteering" class="tab-content">
+        <div class="tab-grid-layout">
+          <div class="tab-info-card">
+            <h3>Shelter Outreach & Campaigning</h3>
+            <p>
+              We visited shelters, spent time understanding the workflow of staff, and actively helped groom, comfort, and feed the animals.
+            </p>
+            <p>
+              This direct involvement gave us the context we needed to write genuine campaign material. By logging volunteering hours, taking emotional photos, and showing the dogs' bright moments, LFP serves as a warm bridge between kenneled dogs and the public.
+            </p>
+            <ul class="tab-features">
+              <li>
+                <svg viewBox="0 0 512 512"><path d="M256 512A256 256 0 1 0 256 0a256 256 0 1 0 0 512zM369 209L241 337c-9.4 9.4-24.6 9.4-33.9 0l-64-64c-9.4-9.4-9.4-24.6 0-33.9s24.6-9.4 33.9 0l47 47L335 175c9.4-9.4 24.6-9.4 33.9 0s9.4 24.6 0 33.9z"/></svg>
+                Direct shelter partnership initiatives
+              </li>
+              <li>
+                <svg viewBox="0 0 512 512"><path d="M256 512A256 256 0 1 0 256 0a256 256 0 1 0 0 512zM369 209L241 337c-9.4 9.4-24.6 9.4-33.9 0l-64-64c-9.4-9.4-9.4-24.6 0-33.9s24.6-9.4 33.9 0l47 47L335 175c9.4-9.4 24.6-9.4 33.9 0s9.4 24.6 0 33.9z"/></svg>
+                Community outreach events hosting
+              </li>
+              <li>
+                <svg viewBox="0 0 512 512"><path d="M256 512A256 256 0 1 0 256 0a256 256 0 1 0 0 512zM369 209L241 337c-9.4 9.4-24.6 9.4-33.9 0l-64-64c-9.4-9.4-9.4-24.6 0-33.9s24.6-9.4 33.9 0l47 47L335 175c9.4-9.4 24.6-9.4 33.9 0s9.4 24.6 0 33.9z"/></svg>
+                Real-time adoption matching facilitation
+              </li>
+            </ul>
+          </div>
+          <div class="tab-visual-side">
+            <div class="asset-frame">
+              <img src="images/campaign_visit.jpg" alt="Campaign Event" class="real-image">
+              <div class="image-placeholder">
+                <svg class="main-icon" viewBox="0 0 512 512">
+                  <path d="M224 256A128 128 0 1 0 224 0a128 128 0 1 0 0 256zm-45.7 48C79.8 304 0 383.8 0 482.3C0 498.7 13.3 512 29.7 512H418.3c16.4 0 29.7-13.3 29.7-29.7C448 383.8 368.2 304 269.7 304H178.3z"/>
+                </svg>
+                <div class="placeholder-tag">Campaign Visual</div>
+                <div class="placeholder-text">images/campaign_visit.jpg</div>
+                <div class="placeholder-desc">Drop a photo of you hosting a booth or sharing information with the public into the images folder to showcase it here.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Paw Divider -->
+  <div class="paw-divider">
+    <svg viewBox="0 0 512 512"><path d="M256 224c35.3 0 64-28.7 64-64s-28.7-64-64-64s-64 28.7-64 64s28.7 64 64 64zm-96-32c0-35.3-28.7-64-64-64s-64 28.7-64 64s28.7 64 64 64s64-28.7 64-64zm192 0c0 35.3 28.7 64 64 64s64-28.7 64-64s-28.7-64-64-64s-64 28.7-64 64zm-146.5 96c-17.7 0-32 14.3-32 32c0 48.6 30 90.2 72.8 107.5c1.4 .6 2.9 1 4.4 1.3c8 1.6 16.3 2.5 24.8 2.5c8.3 0 16.3-.8 24-2.3c1.8-.4 3.7-.9 5.5-1.7C333.6 379.7 362 337.5 362 288c0-17.7-14.3-32-32-32H181.5z"/></svg>
+  </div>
+
+  <!-- Process Journal Entry Quotes Section -->
+  <section id="journal" class="journal-section section-padding">
+    <div class="container journal-container">
+      <div class="section-header">
+        <span class="section-tag">Development Journey</span>
+        <h2>Process Journal Entries</h2>
+        <p>Behind every deliverable is a personal journey of discovery, empathy, and growth. Read through our reflective quotes logged during LFP project development.</p>
+      </div>
+
+      <!-- Quote Sliding Carousel Widget -->
+      <div class="quote-carousel">
+        <div class="quote-decor">“</div>
+        <div class="carousel-track-wrapper">
+          <div class="carousel-track">
+            
+            <!-- Slide 1 -->
+            <div class="carousel-slide">
+              <blockquote class="journal-quote">
+                "Visiting the shelter for the first time was an eye-opener. The dogs don't just need food and shelter; they need their stories told. They need a warm light brought into their kenneled shadows. Our campaign posters and design products aim to do exactly that."
+              </blockquote>
+              <div class="journal-meta">
+                <div class="journal-author-pic">
+                  <svg viewBox="0 0 448 512"><path d="M224 256A128 128 0 1 0 224 0a128 128 0 1 0 0 256zm-45.7 48C79.8 304 0 383.8 0 482.3C0 498.7 13.3 512 29.7 512H418.3c16.4 0 29.7-13.3 29.7-29.7C448 383.8 368.2 304 269.7 304H178.3z"/></svg>
+                </div>
+                <div class="journal-author-info">
+                  <h4>Exhibition Reflection</h4>
+                  <span>Shelter Visit Log #1</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="carousel-slide">
+              <blockquote class="journal-quote">
+                "Designing the posters taught us that advocacy is about hope, not just pity. When we focus on the dogs' vibrant resilience and personalities, people connect immediately. True advocacy is about transforming passive sympathy into direct, local adoption action."
+              </blockquote>
+              <div class="journal-meta">
+                <div class="journal-author-pic">
+                  <svg viewBox="0 0 448 512"><path d="M224 256A128 128 0 1 0 224 0a128 128 0 1 0 0 256zm-45.7 48C79.8 304 0 383.8 0 482.3C0 498.7 13.3 512 29.7 512H418.3c16.4 0 29.7-13.3 29.7-29.7C448 383.8 368.2 304 269.7 304H178.3z"/></svg>
+                </div>
+                <div class="journal-author-info">
+                  <h4>Creative Strategy</h4>
+                  <span>Design & Strategy Log #4</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="carousel-slide">
+              <blockquote class="journal-quote">
+                "Seeing the community interact with our signup sheet and poster display made us realize the sheer power of local initiative. Every dog deserves a name, and every single person who signs up multiplies that dog's voice. We are actively bringing them light."
+              </blockquote>
+              <div class="journal-meta">
+                <div class="journal-author-pic">
+                  <svg viewBox="0 0 448 512"><path d="M224 256A128 128 0 1 0 224 0a128 128 0 1 0 0 256zm-45.7 48C79.8 304 0 383.8 0 482.3C0 498.7 13.3 512 29.7 512H418.3c16.4 0 29.7-13.3 29.7-29.7C448 383.8 368.2 304 269.7 304H178.3z"/></svg>
+                </div>
+                <div class="journal-author-info">
+                  <h4>Community Outreach</h4>
+                  <span>Activation Log #7</span>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Carousel Navigation Controls -->
+        <div class="carousel-controls">
+          <button class="carousel-btn prev" aria-label="Previous Quote">
+            <svg viewBox="0 0 320 512"><path d="M9.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l192 192c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L77.3 256 246.6 86.7c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-192 192z"/></svg>
+          </button>
+          <div class="carousel-dots"></div>
+          <button class="carousel-btn next" aria-label="Next Quote">
+            <svg viewBox="0 0 320 512"><path d="M310.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-192 192c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L242.7 256 73.4 86.7c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l192 192z"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Paw Divider -->
+  <div class="paw-divider">
+    <svg viewBox="0 0 512 512"><path d="M256 224c35.3 0 64-28.7 64-64s-28.7-64-64-64s-64 28.7-64 64s28.7 64 64 64zm-96-32c0-35.3-28.7-64-64-64s-64 28.7-64 64s28.7 64 64 64s64-28.7 64-64zm192 0c0 35.3 28.7 64 64 64s64-28.7 64-64s-28.7-64-64-64s-64 28.7-64 64zm-146.5 96c-17.7 0-32 14.3-32 32c0 48.6 30 90.2 72.8 107.5c1.4 .6 2.9 1 4.4 1.3c8 1.6 16.3 2.5 24.8 2.5c8.3 0 16.3-.8 24-2.3c1.8-.4 3.7-.9 5.5-1.7C333.6 379.7 362 337.5 362 288c0-17.7-14.3-32-32-32H181.5z"/></svg>
+  </div>
+
+  <!-- Interactive Brings Light (Ripple Effect Flow Diagram) Section -->
+  <section id="ripple" class="ripple-section section-padding">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Advocacy Mechanics</span>
+        <h2>How We Bring Light to Shelter Dogs</h2>
+        <p>Our product and actions trigger a cascading network of positive awareness in the community. Click the nodes or cards below to simulate the LFP Advocacy Ripple effect!</p>
+      </div>
+
+      <!-- Interactive Simulator Widget -->
+      <div class="ripple-simulator-card">
+        <div class="ripple-grid">
+          
+          <!-- Left: SVG Interactive Nodes Diagram -->
+          <div class="ripple-visual-container">
+            <svg class="ripple-svg-container" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+              <!-- Grid Background Lines -->
+              <circle cx="200" cy="200" r="170" fill="none" stroke="#2d1c18" stroke-opacity="0.04" stroke-width="1"/>
+              <circle cx="200" cy="200" r="100" fill="none" stroke="#2d1c18" stroke-opacity="0.04" stroke-width="1"/>
+              
+              <!-- Connectors -->
+              <path class="ripple-connector" data-line="1" d="M 200 60 L 320 180" fill="none"/>
+              <path class="ripple-connector" data-line="2" d="M 320 180 L 200 320" fill="none"/>
+              <path class="ripple-connector" data-line="3" d="M 200 320 L 80 180" fill="none"/>
+              <path class="ripple-connector" data-line="4" d="M 80 180 L 200 60" fill="none"/>
+
+              <!-- Node 1: Product Design (Top) -->
+              <g class="ripple-node" data-step="0">
+                <circle cx="200" cy="60" r="30"/>
+                <!-- light bulb SVG icon -->
+                <path d="M200 43c-7.2 0-13 5.8-13 13c0 4.1 1.9 7.8 4.9 10.2V73c0 1.7 1.3 3 3 3h10.2c1.7 0 3-1.3 3-3v-6.8c3-2.4 4.9-6.1 4.9-10.2c0-7.2-5.8-13-13-13zm-2.1 36.1c0 1.7 1.3 3 3 3h4.2c1.7 0 3-1.3 3-3v-1.1h-10.2v1.1z" transform="scale(0.8) translate(50, 14)"/>
+              </g>
+
+              <!-- Node 2: Poster Campaign (Right) -->
+              <g class="ripple-node" data-step="1">
+                <circle cx="320" cy="180" r="30"/>
+                <!-- poster/image SVG icon -->
+                <path d="M312 165h16c4.4 0 8 3.6 8 8v16c0 4.4-3.6 8-8 8h-16c-4.4 0-8-3.6-8-8v-16c0-4.4 3.6-8 8-8zm2 6v12h12v-12h-12z" transform="scale(0.8) translate(79, 39)"/>
+              </g>
+
+              <!-- Node 3: Sign-ups & Reach (Bottom) -->
+              <g class="ripple-node" data-step="2">
+                <circle cx="200" cy="320" r="30"/>
+                <!-- signup/check SVG icon -->
+                <path d="M192 305h16c4.4 0 8 3.6 8 8v16c0 4.4-3.6 8-8 8h-16c-4.4 0-8-3.6-8-8v-16c0-4.4 3.6-8 8-8zm7.3 18.2l6.2-6.2c.8-.8 .8-2 0-2.8l-1.4-1.4c-.8-.8-2-.8-2.8 0l-3.4 3.4-1.4-1.4c-.8-.8-2-.8-2.8 0l-1.4 1.4c-.8 .8-.8 2 0 2.8l4.2 4.2c.8 .8 2 .8 2.8 0z" transform="scale(0.8) translate(50, 79)"/>
+              </g>
+
+              <!-- Node 4: Dog Shelter Visits (Left) -->
+              <g class="ripple-node" data-step="3">
+                <circle cx="80" cy="180" r="30"/>
+                <!-- paw SVG icon -->
+                <path d="M80 168c6 0 10.8-4.8 10.8-10.8S86 146.4 80 146.4s-10.8 4.8-10.8 10.8S74 168 80 168zm-22.8 13.2c4.8 0 8.4-3.6 8.4-8.4s-3.6-8.4-8.4-8.4s-8.4 3.6-8.4 8.4s3.6 8.4 8.4 8.4zm45.6 0c4.8 0 8.4-3.6 8.4-8.4s-3.6-8.4-8.4-8.4s-8.4 3.6-8.4 8.4s3.6 8.4 8.4 8.4zm-22.8 30c-11.4 0-20.4-9-20.4-20.4c0-3 2.4-5.4 5.4-5.4h30c3 0 5.4 2.4 5.4 5.4c0 11.4-9 20.4-20.4 20.4z" transform="scale(0.8) translate(19, 39)"/>
+              </g>
+            </svg>
+          </div>
+
+          <!-- Right: Narrative Step Cards -->
+          <div class="ripple-info-panel">
+            
+            <!-- Step 1 Info -->
+            <div class="ripple-step-card" data-step="0">
+              <h4><span>1</span> Intentional Product Design</h4>
+              <p>We designed custom tags and accessories that spark immediate conversations. When people ask what "LFP" stands for, they open a friendly, direct dialogue about supporting and adopting shelter animals.</p>
+            </div>
+
+            <!-- Step 2 Info -->
+            <div class="ripple-step-card" data-step="1">
+              <h4><span>2</span> Eye-Catching Posters Placement</h4>
+              <p>By putting up highly aesthetic posters in cafes and centers, we showcase kenneled dogs with colorful warmth and optimism, reaching people in their everyday routines and shifting standard shelter stereotypes.</p>
+            </div>
+
+            <!-- Step 3 Info -->
+            <div class="ripple-step-card" data-step="2">
+              <h4><span>3</span> Direct Sign-up SHEET Engagement</h4>
+              <p>We make it extremely easy to take the first step. By signing up, local residents pledge simple micro-volunteering actions, immediately widening the advocacy network of supportive voices.</p>
+            </div>
+
+            <!-- Step 4 Info -->
+            <div class="ripple-step-card" data-step="3">
+              <h4><span>4</span> Shelter Visits & Direct Adoptions</h4>
+              <p>The final ripple: physical visits to local shelters. More volunteers comfort kenneled dogs, social media shares skyrocket, and the shelter kennel vacancies open up as families bring adoptable dogs home into the light.</p>
+            </div>
+
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Paw Divider -->
+  <div class="paw-divider">
+    <svg viewBox="0 0 512 512"><path d="M256 224c35.3 0 64-28.7 64-64s-28.7-64-64-64s-64 28.7-64 64s28.7 64 64 64zm-96-32c0-35.3-28.7-64-64-64s-64 28.7-64 64s28.7 64 64 64s64-28.7 64-64zm192 0c0 35.3 28.7 64 64 64s64-28.7 64-64s-28.7-64-64-64s-64 28.7-64 64zm-146.5 96c-17.7 0-32 14.3-32 32c0 48.6 30 90.2 72.8 107.5c1.4 .6 2.9 1 4.4 1.3c8 1.6 16.3 2.5 24.8 2.5c8.3 0 16.3-.8 24-2.3c1.8-.4 3.7-.9 5.5-1.7C333.6 379.7 362 337.5 362 288c0-17.7-14.3-32-32-32H181.5z"/></svg>
+  </div>
+
+  <!-- Volunteering Hub -->
+  <section id="volunteer" class="volunteer-section section-padding">
+    <div class="container volunteer-grid">
+      <div class="volunteer-text-content">
+        <span class="section-tag">Take Action Today</span>
+        <h2>Be the Voice Shelter Dogs Deserve</h2>
+        <p>
+          Awareness is powerful, but direct action is what transforms lives. Joining the LFP project volunteering network lets you directly advocate, raise shelter engagement, and secure futures for shelter animals.
+        </p>
+
+        <!-- Volunteering Options -->
+        <div class="opp-list">
+          <!-- Option 1 -->
+          <div class="opp-item">
+            <div class="opp-icon">
+              <svg viewBox="0 0 512 512"><path d="M47.6 300.4L228.3 469.1c7.5 7 17.4 10.9 27.7 10.9s20.2-3.9 27.7-10.9L464.4 300.4c30.4-28.3 47.6-68 47.6-109.5v-5.8c0-69.9-50.5-129.5-119.4-141C347 36.5 300.6 51.4 268 84L256 96 244 84c-32.6-32.6-79-47.5-124.6-39.9C50.5 55.6 0 115.2 0 185.1v5.8c0 41.5 17.2 81.2 47.6 109.5z"/></svg>
+            </div>
+            <div class="opp-details">
+              <h4>Direct Kennel Volunteering</h4>
+              <p>Spend time at partner shelters grooming, feeding, walking, and socializing dogs to help keep their spirits high and adoptable.</p>
+            </div>
+          </div>
+
+          <!-- Option 2 -->
+          <div class="opp-item">
+            <div class="opp-icon">
+              <svg viewBox="0 0 512 512"><path d="M448 96c0-35.3-28.7-64-64-64H64C28.7 32 0 60.7 0 96v256c0 35.3 28.7 64 64 64h320c35.3 0 64-28.7 64-64V96zm-96 160h-64v64h-32v-64h-64v-32h64v-64h32v64h64v32z"/></svg>
+            </div>
+            <div class="opp-details">
+              <h4>Poster & Sign-Up Distribution</h4>
+              <p>Help us place posters in popular community nodes and run micro-booths during weekends to capture sign-ups.</p>
+            </div>
+          </div>
+
+          <!-- Option 3 -->
+          <div class="opp-item">
+            <div class="opp-icon">
+              <svg viewBox="0 0 512 512"><path d="M512 96c0 53-43 96-96 96c-13.8 0-26.9-2.9-38.7-8.2l-51.4 51.4c1 4.5 1.5 9.1 1.5 13.8c0 39.8-32.2 72-72 72s-72-32.2-72-72s32.2-72 72-72c4.7 0 9.3 .5 13.8 1.5l51.4-51.4c-5.3-11.8-8.2-24.9-8.2-38.7c0-53 43-96 96-96s96 43 96 96zM156 316.5c0-11.3 9.2-20.5 20.5-20.5h20.5V256h-20.5C142.8 256 115 283.8 115 316.5v20.5H156v-20.5z"/></svg>
+            </div>
+            <div class="opp-details">
+              <h4>Digital Shelter Promotion</h4>
+              <p>Write stories, coordinate photography, and manage social media campaigns that highlight featured shelter dogs.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Glassmorphism Application Card -->
+      <div class="form-card">
+        <div>
+          <h3>Sign Up & Get Involved</h3>
+          <form id="volunteer-form">
+            <div class="form-group">
+              <label for="vol-name" class="form-label">Full Name *</label>
+              <input type="text" id="vol-name" class="form-control" placeholder="Jane Doe" required>
+            </div>
+            <div class="form-group">
+              <label for="vol-email" class="form-label">Email Address *</label>
+              <input type="email" id="vol-email" class="form-control" placeholder="jane@example.com" required>
+            </div>
+            <div class="form-group">
+              <label for="vol-role" class="form-label">Preferred Focus *</label>
+              <select id="vol-role" class="form-control" required style="appearance: none; background-image: url('data:image/svg+xml;charset=UTF-8,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22%23880000%22 stroke-width=%222%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Cpolyline points=%226 9 12 15 18 9%22%3E%3C/polyline%3E%3C/svg%3E'); background-repeat: no-repeat; background-position: right 20px center; background-size: 16px;">
+                <option value="" disabled selected>Select an area of interest</option>
+                <option value="kennels">Direct Kennel Volunteering</option>
+                <option value="posters">Poster & Sign-Up Distribution</option>
+                <option value="digital">Digital Shelter Promotion</option>
+                <option value="other">General Advocacy Support</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="vol-message" class="form-label">Message / Why do you want to join? *</label>
+              <textarea id="vol-message" class="form-control" placeholder="Tell us a little bit about yourself and your passion for shelter dogs..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 10px;">Submit Application</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Paw Divider -->
+  <div class="paw-divider">
+    <svg viewBox="0 0 512 512"><path d="M256 224c35.3 0 64-28.7 64-64s-28.7-64-64-64s-64 28.7-64 64s28.7 64 64 64zm-96-32c0-35.3-28.7-64-64-64s-64 28.7-64 64s28.7 64 64 64s64-28.7 64-64zm192 0c0 35.3 28.7 64 64 64s64-28.7 64-64s-28.7-64-64-64s-64 28.7-64 64zm-146.5 96c-17.7 0-32 14.3-32 32c0 48.6 30 90.2 72.8 107.5c1.4 .6 2.9 1 4.4 1.3c8 1.6 16.3 2.5 24.8 2.5c8.3 0 16.3-.8 24-2.3c1.8-.4 3.7-.9 5.5-1.7C333.6 379.7 362 337.5 362 288c0-17.7-14.3-32-32-32H181.5z"/></svg>
+  </div>
+
+  <!-- Exhibition Gallery Section -->
+  <section id="gallery" class="gallery-section section-padding">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Visual Archives</span>
+        <h2>Exhibition Picture Gallery</h2>
+        <p>A visual log of our campaign posters, community signup setups, and warm moments spent volunteering with adoptable shelter dogs.</p>
+      </div>
+
+      <!-- Sorting Category Filters -->
+      <div class="gallery-filters">
+        <button class="filter-btn active" data-filter="all">All Exhibition Media</button>
+        <button class="filter-btn" data-filter="posters">Posters & Sign-Ups</button>
+        <button class="filter-btn" data-filter="volunteering">Volunteering Actions</button>
+      </div>
+
+      <!-- Grid Masonry Gallery -->
+      <div class="gallery-grid">
+        
+        <!-- Gallery Item 1 (Poster 1) -->
+        <div class="gallery-item" data-category="posters">
+          <span class="gallery-item-tag">Poster 1</span>
+          <div class="gallery-img-wrapper">
+            <img src="images/poster1.png" alt="Exhibition Poster 1" class="real-image">
+            <div class="image-placeholder">
+              <svg class="main-icon" viewBox="0 0 512 512">
+                <path d="M112 0C76.7 0 48 28.7 48 64V448c0 35.3 28.7 64 64 64H384c35.3 0 64-28.7 64-64V64c0-35.3-28.7-64-64-64H112z"/>
+              </svg>
+              <div class="placeholder-tag">Poster Card</div>
+              <div class="placeholder-text">images/poster1.png</div>
+              <div class="placeholder-desc">Drop your first poster graphic with this exact filename to display it here.</div>
+            </div>
+          </div>
+          <div class="gallery-caption">
+            <h4>Advocacy Poster 1</h4>
+            <p>Our first awareness poster design, created to inspire hopeful adoption outcomes rather than general sympathy.</p>
+          </div>
+        </div>
+
+        <!-- Gallery Item 2 (Volunteer 1) -->
+        <div class="gallery-item" data-category="volunteering">
+          <span class="gallery-item-tag">Volunteering</span>
+          <div class="gallery-img-wrapper">
+            <img src="images/volunteer1.jpg" alt="Volunteers at local shelter" class="real-image">
+            <div class="image-placeholder">
+              <svg class="main-icon" viewBox="0 0 512 512">
+                <path d="M464 256A208 208 0 1 0 48 256a208 208 0 1 0 416 0zM0 256a256 256 0 1 1 512 0A256 256 0 1 1 0 256z"/>
+              </svg>
+              <div class="placeholder-tag">Volunteering Card</div>
+              <div class="placeholder-text">images/volunteer1.jpg</div>
+              <div class="placeholder-desc">Drop a photograph showing hands-on shelter work or pet grooming here.</div>
+            </div>
+          </div>
+          <div class="gallery-caption">
+            <h4>Shelter Care Volunteering</h4>
+            <p>Spending quality time feeding and grooming adoptable dogs inside shelter kennels to maintain high spirits.</p>
+          </div>
+        </div>
+
+        <!-- Gallery Item 3 (Poster 2) -->
+        <div class="gallery-item" data-category="posters">
+          <span class="gallery-item-tag">Poster 2</span>
+          <div class="gallery-img-wrapper">
+            <img src="images/poster2.png" alt="Exhibition Poster 2" class="real-image">
+            <div class="image-placeholder">
+              <svg class="main-icon" viewBox="0 0 512 512">
+                <path d="M112 0C76.7 0 48 28.7 48 64V448c0 35.3 28.7 64 64 64H384c35.3 0 64-28.7 64-64V64c0-35.3-28.7-64-64-64H112z"/>
+              </svg>
+              <div class="placeholder-tag">Poster Card</div>
+              <div class="placeholder-text">images/poster2.png</div>
+              <div class="placeholder-desc">Drop your second poster graphic with this exact filename to display it here.</div>
+            </div>
+          </div>
+          <div class="gallery-caption">
+            <h4>Advocacy Poster 2</h4>
+            <p>Second awareness poster utilizing bright wheat colors to symbolize kenneled dogs stepping into the daylight.</p>
+          </div>
+        </div>
+
+        <!-- Gallery Item 4 (Volunteer 2) -->
+        <div class="gallery-item" data-category="volunteering">
+          <span class="gallery-item-tag">Volunteering</span>
+          <div class="gallery-img-wrapper">
+            <img src="images/volunteer2.jpg" alt="Interacting with community members" class="real-image">
+            <div class="image-placeholder">
+              <svg class="main-icon" viewBox="0 0 512 512">
+                <path d="M464 256A208 208 0 1 0 48 256a208 208 0 1 0 416 0zM0 256a256 256 0 1 1 512 0A256 256 0 1 1 0 256z"/>
+              </svg>
+              <div class="placeholder-tag">Outreach Card</div>
+              <div class="placeholder-text">images/volunteer2.jpg</div>
+              <div class="placeholder-desc">Drop a photograph showing booth management or public education events here.</div>
+            </div>
+          </div>
+          <div class="gallery-caption">
+            <h4>Outreach Campaign Setup</h4>
+            <p>Running public education booths in local neighborhoods to distribute booklets and capture volunteer pledges.</p>
+          </div>
+        </div>
+
+        <!-- Gallery Item 5 (Poster 3) -->
+        <div class="gallery-item" data-category="posters">
+          <span class="gallery-item-tag">Poster 3</span>
+          <div class="gallery-img-wrapper">
+            <img src="images/poster3.png" alt="Exhibition Poster 3" class="real-image">
+            <div class="image-placeholder">
+              <svg class="main-icon" viewBox="0 0 512 512">
+                <path d="M112 0C76.7 0 48 28.7 48 64V448c0 35.3 28.7 64 64 64H384c35.3 0 64-28.7 64-64V64c0-35.3-28.7-64-64-64H112z"/>
+              </svg>
+              <div class="placeholder-tag">Poster Card</div>
+              <div class="placeholder-text">images/poster3.png</div>
+              <div class="placeholder-desc">Drop your third poster graphic with this exact filename to display it here.</div>
+            </div>
+          </div>
+          <div class="gallery-caption">
+            <h4>Advocacy Poster 3</h4>
+            <p>Third poster highlighting quantitative metrics representing local shelter adoption speeds and direct volunteer success.</p>
+          </div>
+        </div>
+
+        <!-- Gallery Item 6 (Signup Sheet Photo) -->
+        <div class="gallery-item" data-category="posters">
+          <span class="gallery-item-tag">Sign-Ups</span>
+          <div class="gallery-img-wrapper">
+            <img src="images/signup_sheet.png" alt="Completed community sign-up sheets" class="real-image">
+            <div class="image-placeholder">
+              <svg class="main-icon" viewBox="0 0 512 512">
+                <path d="M96 96c0-35.3 28.7-64 64-64H416c35.3 0 64 28.7 64 64V416c0 35.3-28.7 64-64 64H160c-35.3 0-64-28.7-64-64V96z"/>
+              </svg>
+              <div class="placeholder-tag">Sign-Up Card</div>
+              <div class="placeholder-text">images/signup_sheet.png</div>
+              <div class="placeholder-desc">Drop your community signup sheets graphic layout with this filename to showcase it here.</div>
+            </div>
+          </div>
+          <div class="gallery-caption">
+            <h4>Pledged Campaign Signups</h4>
+            <p>The layout and scanned sign-up drives showing community commitments to become active voices for shelter dogs.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Global Footer -->
+  <footer>
+    <div class="footer-grid">
+      
+      <!-- Brand Info -->
+      <div class="footer-brand">
+        <a href="#hero" class="logo">
+          <svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+            <path d="M256 224c35.3 0 64-28.7 64-64s-28.7-64-64-64s-64 28.7-64 64s28.7 64 64 64zm-96-32c0-35.3-28.7-64-64-64s-64 28.7-64 64s28.7 64 64 64s64-28.7 64-64zm192 0c0 35.3 28.7 64 64 64s64-28.7 64-64s-28.7-64-64-64s-64 28.7-64 64zm-146.5 96c-17.7 0-32 14.3-32 32c0 48.6 30 90.2 72.8 107.5c1.4 .6 2.9 1 4.4 1.3c8 1.6 16.3 2.5 24.8 2.5c8.3 0 16.3-.8 24-2.3c1.8-.4 3.7-.9 5.5-1.7C333.6 379.7 362 337.5 362 288c0-17.7-14.3-32-32-32H181.5z"/>
+          </svg>
+          LFP Project
+        </a>
+        <p>A heartfelt community exhibition showing that design, active volunteering, and public awareness campaigns managed to advocate and bring light to shelter dogs.</p>
+        <div class="footer-socials">
+          <a href="#" class="social-icon" aria-label="Facebook">
+            <svg viewBox="0 0 320 512"><path d="M80 299.3V512H196V299.3h86.5l12.7-107.8H196V122c0-29 14.3-57.3 59.8-57.3H304V0H221.7C133 0 75.3 53.6 75.3 147v44.5H0v107.8h75.3z"/></svg>
+          </a>
+          <a href="#" class="social-icon" aria-label="Instagram">
+            <svg viewBox="0 0 448 512"><path d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9s-58-34.4-93.9-36.2c-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.8 9.9 67.6 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2s34.4-58 36.2-93.9c2.1-37 2.1-147.8 0-184.8zM402.4 344.2c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"/></svg>
+          </a>
+          <a href="#" class="social-icon" aria-label="Twitter">
+            <svg viewBox="0 0 512 512"><path d="M389.2 48h70.6L305.6 224.2 487 464H345L233.7 318.6 106.5 464H35.8L200.7 275.5 26.8 48H172.4L272.9 180.9 389.2 48zM364.4 421.8h39.1L151.1 88h-42L364.4 421.8z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Quick Navigation Links -->
+      <div class="footer-links">
+        <h4>Navigation Links</h4>
+        <ul>
+          <li><a href="#hero">Back to Top</a></li>
+          <li><a href="#why">Why Support Shelter Dogs</a></li>
+          <li><a href="#what">What We've Done</a></li>
+          <li><a href="#journal">Process Journal Reflections</a></li>
+          <li><a href="#ripple">Advocacy Ripple Simulation</a></li>
+          <li><a href="#volunteer">Join Volunteering</a></li>
+          <li><a href="#gallery">Picture Exhibition Gallery</a></li>
+        </ul>
+      </div>
+
+      <!-- Newsletter sign up -->
+      <div class="footer-newsletter">
+        <h4>Stay Updated</h4>
+        <p>Subscribe to receive news on future LFP campaigns, shelter partnerships, and local adoption drives.</p>
+        <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Subscribed successfully!'); this.reset();">
+          <input type="email" class="form-control" placeholder="your@email.com" required aria-label="Email Address">
+          <button type="submit" class="btn btn-accent">Join</button>
+        </form>
+      </div>
+
+    </div>
+
+    <!-- Bottom Copyright -->
+    <div class="footer-bottom">
+      <p>&copy; 2026 LFP Project Exhibition. Crafted with care for shelter dog advocacy.</p>
+      <p>Brings Light &amp; Raises Awareness</p>
+    </div>
+  </footer>
+
+  <!-- Volunteering Submission Success Toast Message -->
+  <div id="success-toast" class="toast-msg">
+    <svg viewBox="0 0 512 512">
+      <path d="M256 512A256 256 0 1 0 256 0a256 256 0 1 0 0 512zM369 209L241 337c-9.4 9.4-24.6 9.4-33.9 0l-64-64c-9.4-9.4-9.4-24.6 0-33.9s24.6-9.4 33.9 0l47 47L335 175c9.4-9.4 24.6-9.4 33.9 0s9.4 24.6 0 33.9z"/>
+    </svg>
+    <span>Success Toast Message</span>
+  </div>
+
+</body>
+</html>
