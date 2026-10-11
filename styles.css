@@ -537,27 +537,7 @@ nav {
 }
 
 .why-badge {
-  position: absolute;
-  bottom: -20px;
-  left: 30px;
-  background: var(--color-secondary);
-  color: var(--color-dark);
-  padding: 20px 30px;
-  border-radius: var(--radius-md);
-  box-shadow: var(--shadow-lg);
-  z-index: 3;
-  font-family: var(--font-serif);
-  font-weight: 800;
-  font-size: 1.25rem;
-  border: 1px solid rgba(255, 255, 255, 0.2);
-}
-
-.why-badge span {
-  display: block;
-  font-size: 2.2rem;
-  color: var(--color-primary);
-  line-height: 1;
-  margin-bottom: 4px;
+  display: none !important;
 }
 
 .why-content h2 {
@@ -1525,11 +1505,6 @@ footer {
   
   .why-img-card.offset {
     transform: translateY(0);
-  }
-  
-  .why-badge {
-    bottom: -10px;
-    left: 10px;
   }
   
   .footer-grid {
